@@ -1,3 +1,1 @@
-Welcome to the TomoPy wiki!
-
-Here you will find our current project roadmap.
+Welcome to the TomoPy wiki! Here you will find our current project roadmap, and a description of our core values.
