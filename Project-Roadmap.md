@@ -1,5 +1,3 @@
-# The TomoPy Project Roadmap
-
 A roadmap is a document containing an ordered list of our project's development priorities for the future. It helps us organize our thoughts and communicate to others about what we are trying to accomplish and what we may need help doing. This roadmap does not have deadlines or specific tasks (that's what our project boards are for), but instead, it is a general overview of our future goals.
 
 ## The Roadmap
